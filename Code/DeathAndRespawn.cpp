@@ -5,11 +5,6 @@ void AFF_PlayerCharacter::OnHealthChanged(float health)
 {
 	if (!bIsDead)
 	{
-		if (StatUIInstance != nullptr)
-		{
-			//StatUIInstance->UpdateStats(StatsComponent);
-		}
-
 		if (bCanPlayDamagedSound)
 		{
 			GetGameMode()->PlaySFX(SFXTakeDamage, this, TakeDamagePitch, TakeDamageVolume);
@@ -20,8 +15,6 @@ void AFF_PlayerCharacter::OnHealthChanged(float health)
 		if (health <= 0 && !bIsDead && !bIsArenaMode)
 		{
 			bIsDead = true;
-
-			UE_LOG(LogTemp, Warning, TEXT("Player is ded"));
 
 			GetCharacterMovement()->DisableMovement();
 
@@ -52,8 +45,6 @@ void AFF_PlayerCharacter::OnHealthChanged(float health)
 		{
 			bIsDead = true;
 
-			UE_LOG(LogTemp, Warning, TEXT("Passt Prefekt"));
-
 			GetCharacterMovement()->DisableMovement();
 
 			bIsShooting = false;
@@ -64,8 +55,6 @@ void AFF_PlayerCharacter::OnHealthChanged(float health)
 			{
 				PlayAnimMontage(DeathMontage);
 			}
-
-			UE_LOG(LogTemp, Warning, TEXT("My Channel: %d"), GetChannel());
 
 			if (AFF_PlayerCharacter* OtherPlayer = Cast<AFF_PlayerCharacter>(GetGameMode()->GetOtherPlayer(OriginalChannel)))
 			{

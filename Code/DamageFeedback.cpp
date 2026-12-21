@@ -27,10 +27,7 @@ void AFF_PlayerCharacter::ToggleFlicker()
 
 void AFF_PlayerCharacter::StopFlicker()
 {
-	UE_LOG(LogTemp, Warning, TEXT("Stop Flicker was called"));
-
 	GetWorld()->GetTimerManager().ClearTimer(FlickerHandle);
 
 	GetMesh()->SetVisibility(true);
-
 }

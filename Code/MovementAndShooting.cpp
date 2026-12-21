@@ -9,7 +9,6 @@ void AFF_PlayerCharacter::Move(const FInputActionValue& Value)
 
 	if (Controller != nullptr)
 	{
-
 		//Move forward/backward
 		AddMovementInput(FVector::ForwardVector, MovementVector.Y);
 
