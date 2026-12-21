@@ -4,7 +4,7 @@
 
 Two players enter the same procedurally generated dungeon on separate halves of the screen. One plays a raccoon mage, the other a red panda mage. Each fights through rooms and collects upgrades. In the final arena the split disappears, and the two builds face each other in a duel.
 
-[**Download the team trailer (1:11)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Trailer.mp4) · [**Explore my C++ samples**](Code)
+[**Download for Windows (487 MiB)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Windows.zip) · [**Team trailer (1:11)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Trailer.mp4) · [**Explore my C++ samples**](Code)
 
 ![Two players fighting through parallel rooms in split-screen, followed by their duel in a shared arena](media/gameplay.gif)
 
@@ -31,8 +31,12 @@ When the players enter the arena, both controllers switch to a shared camera. I 
 - **[Damage](Code/Damage.cpp) and [hit feedback](Code/DamageFeedback.cpp)** — I worked on health changes, hit events and temporary invulnerability. A timer flashes the character mesh to make that state visible.
 - **[Main menu](Code/MainMenu.cpp) and [pause menu](Code/PauseMenu.cpp)** — I implemented menu navigation, audio and graphics panels, and confirmation screens. Returning to the main menu removes the second local player before the level loads.
 
+## Play on Windows
+
+1. Download **Feral-Faith-Windows.zip** from the [release](https://github.com/niklasliam/Feral-Faith/releases/tag/showcase-2026) and extract the entire archive.
+2. Open the **Feral Faith** folder and run **FeralFaith.exe**. Keep the **AwesomeProject** and **Engine** folders next to the launcher.
+3. Play locally with a second player. The Unreal Editor is not required.
+
 ## Credits and source
 
 Feral Faith was created by Kafkaesque Studios, our student team. The trailer and gameplay captures show the team's work. The original Unreal project stays private. This repository contains selected contributions by Niklas Mosbach from shared classes, with [implementation notes](Code/README.md).
-
-
