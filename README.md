@@ -4,7 +4,7 @@
 
 Two players enter the same procedurally generated dungeon on separate halves of the screen. One plays a raccoon mage, the other a red panda mage. Each fights through rooms and collects upgrades. In the final arena the split disappears, and the two builds face each other in a duel.
 
-[**Download for Windows (487 MiB)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Windows.zip) · [**Team trailer (1:11)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Trailer.mp4) · [**Explore my C++ samples**](Code)
+[**Download for Windows (487 MiB)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Windows.zip) · [**Team trailer (1:11)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Trailer.mp4) · [**Studio website**](https://kafkaesquestudios.com/) · [**My C++ work**](Code)
 
 ![Two players fighting through parallel rooms in split-screen, followed by their duel in a shared arena](media/gameplay.gif)
 
@@ -13,6 +13,12 @@ Two players enter the same procedurally generated dungeon on separate halves of 
 I directed Feral Faith during my fourth semester and was one of four programmers. I coordinated the project with my co-lead in sound design. Our team also included three artists, two content and marketing creators, a composer and a VFX artist responsible for the trailer.
 
 We used weekly team meetings to assign tasks and agree on deadlines. A separate meeting with the discipline leads gave us time to plan the next steps across programming, art, audio and content. A dedicated lead programmer oversaw the programming team.
+
+## Player controls and combat
+
+[Player character](Code/Source/FF_PlayerCharacter.cpp) · [Character header](Code/Source/FF_PlayerCharacter.h) · [All systems](Code/Directory.md) · [78 commits and asset changes](Code/History.md)
+
+I used separate input vectors for movement and aim. A player can back away from an enemy while shooting at it. Releasing the firing input lets movement control the character’s facing again.
 
 ## From split-screen to a duel
 
@@ -27,7 +33,7 @@ When the players enter the arena, both controllers switch to a shared camera. I 
 
 ## Other systems I worked on
 
-- **[Movement and shooting](Code/MovementAndShooting.cpp)** — I separated movement from aiming so players can strafe while firing. The character turns toward the shot direction and the current fire-rate stat sets the cooldown.
+- **[Shooting](Code/MovementAndShooting.cpp) and [projectiles](Code/Archive/43a5a7d/FF_Projectile.cpp)** — The character turns toward the aim direction and checks the fire-rate cooldown. The linked prototype shows how I handled projectile launch and overlap events before the team expanded the system.
 - **[Damage](Code/Damage.cpp) and [hit feedback](Code/DamageFeedback.cpp)** — I worked on health changes, hit events and temporary invulnerability. A timer flashes the character mesh to make that state visible.
 - **[Main menu](Code/MainMenu.cpp) and [pause menu](Code/PauseMenu.cpp)** — I implemented menu navigation, audio and graphics panels, and confirmation screens. Returning to the main menu removes the second local player before the level loads.
 
@@ -39,4 +45,4 @@ When the players enter the arena, both controllers switch to a shared camera. I 
 
 ## Credits and source
 
-Feral Faith was created by Kafkaesque Studios, our student team. The trailer and gameplay captures show the team's work. The original Unreal project stays private. This repository contains selected contributions by Niklas Mosbach from shared classes, with [implementation notes](Code/README.md).
+Feral Faith was created by Kafkaesque Studios, our student team. The trailer and gameplay captures show the team's work. The original Unreal project stays private. The [implementation notes](Code/README.md) distinguish my work from shared systems and earlier prototypes.

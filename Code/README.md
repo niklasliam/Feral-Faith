@@ -2,6 +2,14 @@
 
 These excerpts come from the private Unreal Engine 5.7 project at `f3cc75a`. I selected my method bodies from shared classes using the Git history. Class declarations, some signatures and surrounding systems were developed with the other programmers. The excerpts require the original project and Blueprint assets to compile.
 
+[Player character](Source/FF_PlayerCharacter.cpp) · [Header](Source/FF_PlayerCharacter.h) · [Source directory](Directory.md) · [Commit history](History.md)
+
+## From a boss kill to a shared camera
+
+- [Boss death](Source/FF_BaseEnemyAI.cpp) connects the enemy logic to the player’s health and arena sequence. The [transition widget](Source/FF_ArenaTransition.cpp) handles the countdown.
+- [Game mode](Source/FF_GameMode.cpp) preserves each player’s original channel before switching cameras. In [the character](Source/FF_PlayerCharacter.cpp), `ArenaFight` turns off split-screen. `DisablePlayerMovement` temporarily blocks input and schedules its return after three seconds.
+- The current victory path calls `Camera->Play()`. The previous interpolation code is included for context. Its timer setup in `StartZoomToPlayer` is commented out in this revision.
+
 ## Why the same hit can lead to two outcomes
 
 1. [Damage.cpp](Damage.cpp) shows my part of the stats component. After the shared invulnerability check passes, it enables hit audio, subtracts health, broadcasts the hit and starts the protected state. The team’s timer code is omitted.
@@ -19,7 +27,10 @@ These excerpts come from the private Unreal Engine 5.7 project at `f3cc75a`. I s
 | [MainMenu.cpp](MainMenu.cpp) | Setting up button bindings and switching between audio and graphics panels. |
 | [PauseMenu.cpp](PauseMenu.cpp) | Confirming a return to the main menu removes the second local player before loading the level. Cancelling returns to the first panel. |
 
-The full projectile implementation, level generation, enemy systems and game mode remain in the team repository.
+## More gameplay systems
 
-For readability, I omitted debug logging and an unused UI block. Method names follow the original project.
+The [bear trap](Source/FF_BearTrap.cpp) tracks players it has already hit. The [stats component](Source/FF_StatsComponent.cpp) handles damage, freeze and invulnerability. The [animation instance](Source/FF_AnimationInstance.cpp) listens for health changes. Compare the [original HUD](Archive/cd37f68/FF_StatUI.cpp) and [projectile prototype](Archive/43a5a7d/FF_Projectile.cpp) with the later edits in the [directory](Directory.md).
 
+The full team project remains private. The short examples below this guide focus on individual actions. The Source and Archive folders include shared context and historical implementations.
+
+For readability, I omitted debug logging and an unused UI block from the short examples. Method names follow the original project.

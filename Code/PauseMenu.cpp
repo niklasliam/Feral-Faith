@@ -1,3 +1,4 @@
+// My menu navigation and confirmation logic. MichaelB-afk also edited the pause menu.
 // Feral Faith | Niklas Mosbach | Unreal Engine 5.7
 // Selected methods from FF_PauseMenu.cpp at f3cc75a. Requires the team project.
 

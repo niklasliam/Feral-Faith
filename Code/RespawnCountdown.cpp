@@ -1,3 +1,4 @@
+// My countdown and cancellation code. The widget and game mode also contain edits by teammates.
 // FF_RespawnUI.cpp | Niklas Mosbach | f3cc75a
 void UFF_RespawnUI::StartSequence()
 {

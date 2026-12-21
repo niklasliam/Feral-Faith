@@ -1,3 +1,4 @@
+// My widget bindings and navigation. MichaelB-afk also worked on this menu.
 // Feral Faith | Niklas Mosbach | Unreal Engine 5.7
 // Selected methods from FF_MainMenu.cpp at f3cc75a. Requires the team project.
 

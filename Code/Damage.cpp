@@ -1,3 +1,4 @@
+// My damage and cooldown excerpts from the stats component, shared with BigMoneyMichael and AesirSkadi.
 // Feral Faith | Niklas Mosbach | Unreal Engine 5.7
 // My excerpts from FF_StatsComponent.cpp, revision f3cc75a.
 // Inside ApplyDamage, after the shared invulnerability check (lines 218-224).

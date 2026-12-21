@@ -1,3 +1,4 @@
+// My methods from the shared player class. Teammates also contributed to signatures, setup and integration.
 // Feral Faith | Niklas Mosbach | Unreal Engine 5.7
 // Selected methods from FF_PlayerCharacter.cpp at f3cc75a. Requires the team project.
 

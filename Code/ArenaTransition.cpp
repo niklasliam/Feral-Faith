@@ -1,3 +1,4 @@
+// My camera and channel changes in the shared GameMode. MichaelB-afk and AesirSkadi also edited the class.
 // Feral Faith | Niklas Mosbach | f3cc75a
 // Excerpts from the shared AFF_GameMode::EnterArena method.
 // The surrounding player loop, teleport and cast are omitted.
