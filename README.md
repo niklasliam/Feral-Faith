@@ -1,10 +1,10 @@
 # Feral Faith
 
-**Project Lead & Gameplay Programmer · Unreal Engine 5.7 · C++ · Local multiplayer**
+**Project Lead & Gameplay Programmer · Unreal Engine 5.7 · C++ · Local multiplayer · About 4 months**
 
 Two players enter the same procedurally generated dungeon on separate halves of the screen. One plays a raccoon mage, the other a red panda mage. Each fights through rooms and collects upgrades. In the final arena the split disappears, and the two builds face each other in a duel.
 
-[**Download for Windows (487 MiB)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Windows.zip) · [**Team trailer (1:11)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Trailer.mp4) · [**Studio website**](https://kafkaesquestudios.com/) · [**My C++ work**](Code)
+[**Download for Windows (487 MiB)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Windows.zip) · [**Team trailer (1:11)**](https://github.com/niklasliam/Feral-Faith/releases/download/showcase-2026/Feral-Faith-Trailer.mp4) · [**Studio website**](https://kafkaesquestudios.com/) · [**Production notes (PDF)**](Production-Notes.pdf) · [**My C++ work**](Code)
 
 ![Two players fighting through parallel rooms in split-screen, followed by their duel in a shared arena](media/gameplay.gif)
 
@@ -12,7 +12,9 @@ Two players enter the same procedurally generated dungeon on separate halves of 
 
 I directed Feral Faith during my fourth semester and was one of four programmers. I coordinated the project with my co-lead in sound design. Our team also included three artists, two content and marketing creators, a composer and a VFX artist responsible for the trailer.
 
-We used weekly team meetings to assign tasks and agree on deadlines. A separate meeting with the discipline leads gave us time to plan the next steps across programming, art, audio and content. A dedicated lead programmer oversaw the programming team.
+We planned around one goal. Two players had to be able to finish their dungeon runs and face each other on the same screen. We kept online play out of scope and used variations of regular enemies for the mini-bosses. Our lead programmer handled technical direction.
+
+[Read the three-page production notes](Production-Notes.pdf) for the milestone plan, how we divided the work and what I would change about the handoff between gameplay and marketing.
 
 ## Player controls and combat
 
